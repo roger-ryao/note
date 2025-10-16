@@ -21,7 +21,7 @@ sudo apt-get install -y docker-ce docker-ce-cli containerd.io docker-compose-plu
 ```
 ## 2. Install Rancher
 ```bash
-sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher:v2.6.9
+sudo docker run -d --restart=unless-stopped -p 80:80 -p 443:443 --privileged rancher/rancher:v2.12.2
 ```
 - get container id & get rancher default password
 ```bash
